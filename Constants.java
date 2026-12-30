@@ -19,7 +19,7 @@ public final class Constants {
   //  Wheel / gearing 
   public static final double WHEEL_DIAMETER_M = Units.inchesToMeters(4.0); // wheel diameter stock mk5n wheels
   public static final double WHEEL_CIRCUMFERENCE_M = Math.PI * WHEEL_DIAMETER_M;
-  public static final double DRIVE_GEAR_RATIO = 6.03; // mk5n gear ration 
+  public static final double DRIVE_GEAR_RATIO = 6.03; // mk5n r2 gear ration 
 
   //  Inversions (flip if a module drives backwards or steers the wrong way)
   public static final boolean[] DRIVE_INVERTED = {true,false,true,false}; 
